@@ -1,0 +1,10 @@
+answers/
+results/my_scores.csv
+codeforces/build/
+codeforces/prompts.jsonl
+codeforces/package/
+__pycache__/
+*.bak
+*.tmp
+.env
+.keys*

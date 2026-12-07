@@ -1,0 +1,24 @@
+system,system_type,selectbench_score,cost_per_1k_usd,omni_accuracy_pct,omni_hallucination_pct,acc_basic_skills,acc_logical_csqa,acc_xybench,acc_codeforces,most_chosen_model
+Telluvian Model Select · 112,telluvian,78.58,9.44,67.0,29.29,95.67,83.33,71.85,100.0,Claude Opus 5.5 (29%)
+Telluvian Model Select · 109,telluvian,78.08,7.88,66.33,32.67,95.67,83.33,71.85,100.0,Claude Opus 5.5 (32%)
+Gemini 4 Neon,model,76.83,30.7,56.33,13.74,95.0,80.83,75.56,97.78,
+Gemini 4 Carbon,model,76.42,23.07,47.0,2.52,94.0,83.75,77.04,98.89,
+GPT-6.2 Astra,model,74.17,5.2,65.33,54.81,95.67,84.58,63.33,100.0,
+Telluvian Model Select · 100,telluvian,74.0,1.13,59.0,54.47,95.67,83.75,77.41,90.0,GPT-6.2 Sol (27%)
+Claude Opus 5.5,model,74.0,8.85,65.0,66.67,94.33,83.33,70.74,98.89,
+Gemini 4 Hydrogen,model,73.83,12.26,45.33,6.71,94.0,82.5,71.11,98.89,
+Thesean Ship · Opus,router,72.83,4.52,63.67,68.81,94.33,80.83,71.48,97.78,not reported
+Thesean Ship · Sol,router,71.42,0.97,59.33,48.36,95.67,80.83,61.85,100.0,not reported
+GPT-6.2 Sol,model,70.83,1.52,61.67,65.22,95.67,82.92,60.74,100.0,
+GPT-6.1 Terra,model,68.5,1.26,45.0,38.18,95.33,83.75,64.44,98.89,
+Microsoft Foundry (quality mode),router,65.25,10.31,49.33,80.26,95.33,82.5,67.78,100.0,GPT-5.5 (29%)
+Muse Ember,model,63.58,0.96,33.67,33.67,93.0,70.0,77.78,80.0,
+Telluvian Model Select · 94,telluvian,63.5,0.51,41.67,80.0,95.33,83.33,77.41,91.11,GPT-6 Luna (27%)
+OpenRouter Auto,router,62.08,3.84,41.0,62.15,94.67,79.17,63.33,96.67,GPT-6 Luna (67%)
+OpenRouter Auto (medium),router,61.83,3.38,41.33,69.89,94.33,80.42,67.04,93.33,GPT-6 Luna (67%)
+DeepSeek v4.1 Flash,model,61.25,0.92,39.33,58.24,94.67,75.0,66.3,88.89,
+Microsoft Foundry (default),router,59.92,0.47,34.67,64.8,94.0,77.92,69.26,95.56,GPT-5.6 Luna (42%)
+Telluvian Model Select · 88,telluvian,59.5,0.35,36.0,63.02,95.33,78.75,62.96,91.11,GPT-6 Luna (52%)
+GPT-6 Luna,model,57.92,0.33,39.0,85.25,94.67,82.5,62.96,91.11,
+GLM 5.3 Flash,model,56.33,0.91,24.33,34.8,95.0,76.67,64.07,44.44,
+Weave,router,54.5,0.77,27.67,46.08,91.67,77.5,71.11,20.0,MiMo v2.6 Pro (96%)
