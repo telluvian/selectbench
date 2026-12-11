@@ -110,13 +110,13 @@ SelectBench combines five public sources into one test of everyday and expert wo
 
 ## How to run
 
-**Setup** (Python 3.10 or later):
+**Setup** (needs [uv](https://docs.astral.sh/uv/) and Python 3.10 or later):
 
 ```bash
-pip install -r requirements.txt
+uv sync
 export OPENAI_API_KEY=...      # used by the AA-Omniscience grader on every run
 export HF_TOKEN=...            # XYBench is gated: accept its terms on Hugging Face first
-python fetch_codeforces.py     # downloads the Codeforces statements and tests (about 5 minutes)
+uv run fetch_codeforces.py     # downloads the Codeforces statements and tests (about 5 minutes)
 ```
 
 A full run is 1,200 requests plus 300 grader requests. `--cap` stops at a spend limit (default $50), and running the same command again resumes where it stopped.
@@ -125,7 +125,7 @@ A full run is 1,200 requests plus 300 grader requests. `--cap` stops at a spend 
 
 ```bash
 export TELLUVIAN_API_KEY=...
-python run.py --system model-select-100 --provider telluvian --level 100   # or a model: --level claude-opus-5.5
+uv run run.py --system model-select-100 --provider telluvian --level 100   # or a model: --level claude-opus-5.5
 ```
 
 Each answer records the model Model Select chose. Its cost is that model's list price on all tokens used, plus the Model Select fee of $0.05 per 1M prompt tokens.
@@ -133,9 +133,9 @@ Each answer records the model Model Select chose. Its cost is that model's list 
 ### Other models
 
 ```bash
-python run.py --system gpt-6.2-astra --provider openai    --model gpt-6.2-astra   --price 8 40
-python run.py --system opus-5.5      --provider anthropic --model claude-opus-5-5 --price 4 20
-python run.py --system neon          --provider gemini    --model gemini-4-neon   --price 3 15
+uv run run.py --system gpt-6.2-astra --provider openai    --model gpt-6.2-astra   --price 8 40
+uv run run.py --system opus-5.5      --provider anthropic --model claude-opus-5-5 --price 4 20
+uv run run.py --system neon          --provider gemini    --model gemini-4-neon   --price 3 15
 ```
 
 `--price` is the list price in dollars per 1M input and output tokens.
@@ -145,14 +145,14 @@ python run.py --system neon          --provider gemini    --model gemini-4-neon 
 Any router with an OpenAI-compatible endpoint:
 
 ```bash
-python run.py --system my-router --provider chat --model their-model-id \
+uv run run.py --system my-router --provider chat --model their-model-id \
               --base-url https://example.com/v1/chat/completions --key-env MY_ROUTER_KEY
 ```
 
 If the router reports its own cost (an `x-router-cost-usd` header or `usage.cost`), that cost is used. Routers that need options take them as JSON and headers, for example Microsoft Foundry in quality mode:
 
 ```bash
-python run.py --system foundry-quality --provider chat --model model-router-1 \
+uv run run.py --system foundry-quality --provider chat --model model-router-1 \
               --base-url https://<resource>.services.ai.azure.com/openai/v1/chat/completions --key-env FOUNDRY_KEY \
               --extra-body '{"routing_config": {"mode": "quality", "session_affinity": {"strategy": "none"}}}' \
               --extra-header 'Foundry-Features: ModelRouterControls=V1Preview'
@@ -172,7 +172,7 @@ Each program runs as the sandbox user with no network, no subprocesses and no fi
 ### Score
 
 ```bash
-python score.py
+uv run score.py
 ```
 
 Prints each system's score and cost, and writes `results/my_scores.csv` to compare with `results/published.csv`.
